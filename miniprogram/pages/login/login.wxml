@@ -1,0 +1,51 @@
+<view class="container login-container">
+  <view class="login-content">
+    <!-- Logo和名称 -->
+    <view class="logo-area">
+      <view class="logo-icon">🌈</view>
+      <text class="app-name">心桥</text>
+      <text class="app-slogan">了解自己，是改变的第一步</text>
+    </view>
+
+    <!-- 介绍 -->
+    <view class="intro-cards">
+      <view class="intro-item">
+        <text class="intro-icon">📊</text>
+        <text class="intro-text">专业心理量表测评</text>
+      </view>
+      <view class="intro-item">
+        <text class="intro-icon">💡</text>
+        <text class="intro-text">个性化结果解读</text>
+      </view>
+      <view class="intro-item">
+        <text class="intro-icon">🌱</text>
+        <text class="intro-text">丰富自助成长资源</text>
+      </view>
+    </view>
+
+    <!-- 登录按钮 -->
+    <view class="login-actions">
+      <button class="btn-primary login-btn" bind:tap="handleLogin">
+        微信授权登录
+      </button>
+
+      <view class="guest-link" bind:tap="handleGuest">
+        <text>先看看，稍后登录</text>
+      </view>
+    </view>
+
+    <!-- 隐私说明 -->
+    <view class="privacy">
+      <text class="privacy-text">登录即表示同意</text>
+      <text class="privacy-link" bind:tap="showPrivacy">《用户协议》</text>
+      <text class="privacy-text">和</text>
+      <text class="privacy-link" bind:tap="showPrivacy">《隐私政策》</text>
+    </view>
+  </view>
+
+  <!-- 底部 -->
+  <view class="login-footer">
+    <text class="footer-emoji">🫂</text>
+    <text class="footer-text">你的每一次求助，都是勇敢的表现</text>
+  </view>
+</view>

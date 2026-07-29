@@ -1,0 +1,48 @@
+<view class="container">
+  <!-- 分类筛选标签栏 -->
+  <scroll-view class="tabs-wrap" scroll-x enable-flex>
+    <view class="tabs">
+      <view
+        class="tab {{activeCategory === item.value ? 'tab-active' : ''}}"
+        wx:for="{{categories}}"
+        wx:key="value"
+        data-value="{{item.value}}"
+        bind:tap="switchCategory"
+      >
+        {{item.label}}
+      </view>
+    </view>
+  </scroll-view>
+
+  <!-- 资源列表 -->
+  <view class="resource-grid" wx:if="{{list.length > 0}}">
+    <view
+      class="card resource-card"
+      wx:for="{{list}}"
+      wx:key="id"
+      data-id="{{item.id}}"
+      bind:tap="goDetail"
+    >
+      <view class="resource-category">
+        <text class="tag tag-info">{{item.category_name}}</text>
+      </view>
+      <text class="resource-title">{{item.title}}</text>
+      <text class="resource-summary">{{item.summary}}</text>
+      <view class="resource-footer">
+        <text class="resource-views">{{item.view_count || 0}} 次浏览</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 空状态 -->
+  <view class="empty-state" wx:if="{{list.length === 0 && !loading}}">
+    <text class="empty-icon">📚</text>
+    <text class="empty-text">暂无相关资源</text>
+    <text class="empty-sub">换个分类试试吧</text>
+  </view>
+
+  <!-- 加载 -->
+  <view class="loading" wx:if="{{loading}}">
+    <text class="loading-text">加载中...</text>
+  </view>
+</view>

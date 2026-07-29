@@ -1,0 +1,151 @@
+.progress-wrap {
+  display: flex;
+  align-items: center;
+  margin-bottom: 32rpx;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 12rpx;
+  background: #F5E6DD;
+  border-radius: 6rpx;
+  overflow: hidden;
+  margin-right: 20rpx;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #FF8C69, #FFAB91);
+  border-radius: 6rpx;
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  font-size: 26rpx;
+  color: #888888;
+  white-space: nowrap;
+}
+
+.question-card {
+  padding: 40rpx 32rpx;
+  margin-bottom: 32rpx;
+}
+
+.question-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+
+.question-num {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #FF8C69;
+  margin-right: 16rpx;
+}
+
+.question-dim-tag {
+  padding: 4rpx 16rpx;
+  background: #FFF0EB;
+  color: #FF8C69;
+  font-size: 22rpx;
+  border-radius: 16rpx;
+}
+
+.question-text {
+  display: block;
+  font-size: 32rpx;
+  line-height: 1.8;
+  color: #333333;
+  margin-bottom: 32rpx;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  padding: 24rpx 28rpx;
+  border: 2rpx solid #F0E0D6;
+  border-radius: 16rpx;
+  background: #FFFAF8;
+  transition: all 0.2s ease;
+}
+
+.option:active {
+  transform: scale(0.98);
+}
+
+.option-selected {
+  border-color: #FF8C69;
+  background: #FFF5F0;
+}
+
+.option-radio {
+  width: 36rpx;
+  height: 36rpx;
+  border: 3rpx solid #DDD;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20rpx;
+  flex-shrink: 0;
+}
+
+.option-selected .option-radio {
+  border-color: #FF8C69;
+}
+
+.radio-dot {
+  width: 20rpx;
+  height: 20rpx;
+  background: #FF8C69;
+  border-radius: 50%;
+}
+
+.option-label {
+  flex: 1;
+  font-size: 28rpx;
+  color: #333333;
+}
+
+.option-score {
+  font-size: 24rpx;
+  color: #AAAAAA;
+  margin-left: 12rpx;
+}
+
+.nav-btns {
+  display: flex;
+  gap: 20rpx;
+  padding: 32rpx 0;
+}
+
+.nav-btn {
+  flex: 1;
+  padding: 22rpx 0;
+  border-radius: 48rpx;
+  font-size: 30rpx;
+  text-align: center;
+}
+
+.submit-btn {
+  flex: 2;
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120rpx 0;
+}
+
+.loading-text {
+  font-size: 28rpx;
+  color: #AAAAAA;
+}

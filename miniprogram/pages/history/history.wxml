@@ -1,0 +1,38 @@
+<view class="container">
+  <!-- 列表 -->
+  <view wx:if="{{list.length > 0}}">
+    <view
+      class="card history-item"
+      wx:for="{{list}}"
+      wx:key="id"
+      data-id="{{item.id}}"
+      data-item="{{item}}"
+      bind:tap="goDetail"
+    >
+      <view class="history-header">
+        <text class="history-date">{{item.date}}</text>
+        <text class="tag tag-{{item.level}} level-tag">{{item.levelText}}</text>
+      </view>
+      <view class="history-scores">
+        <view class="mini-score" wx:for="{{item.miniScores}}" wx:key="key">
+          <text class="mini-label">{{item.label}}</text>
+          <text class="mini-val">{{item.value}}</text>
+        </view>
+      </view>
+      <text class="history-total">综合得分：{{item.total_score}}分</text>
+    </view>
+  </view>
+
+  <!-- 空状态 -->
+  <view class="empty-state" wx:if="{{list.length === 0 && !loading}}">
+    <text class="empty-icon">📋</text>
+    <text class="empty-text">还没有测评记录</text>
+    <text class="empty-sub">去完成第一次测评吧</text>
+    <view class="btn-primary" style="margin-top:32rpx; padding:20rpx 60rpx;" bind:tap="goAssess">开始测评</view>
+  </view>
+
+  <!-- 加载 -->
+  <view class="loading" wx:if="{{loading}}">
+    <text class="loading-text">加载中...</text>
+  </view>
+</view>

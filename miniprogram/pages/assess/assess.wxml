@@ -1,0 +1,53 @@
+<view class="container">
+  <!-- 进度条 -->
+  <view class="progress-wrap">
+    <view class="progress-bar">
+      <view class="progress-fill" style="width: {{progress}}%"></view>
+    </view>
+    <text class="progress-text">{{currentIndex + 1}} / {{questions.length}}</text>
+  </view>
+
+  <!-- 题目卡片 -->
+  <view class="card question-card" wx:if="{{currentQuestion}}">
+    <view class="question-header">
+      <text class="question-num">Q{{currentIndex + 1}}</text>
+      <text class="question-dim-tag" wx:if="{{currentQuestion.dimension}}">{{currentQuestion.dimension}}</text>
+    </view>
+    <text class="question-text">{{currentQuestion.question}}</text>
+
+    <!-- 选项 -->
+    <view class="options">
+      <view
+        class="option {{selectedScore === item.score ? 'option-selected' : ''}}"
+        wx:for="{{optionLabels}}"
+        wx:key="score"
+        data-score="{{item.score}}"
+        bind:tap="selectOption"
+      >
+        <view class="option-radio">
+          <view class="radio-dot" wx:if="{{selectedScore === item.score}}"></view>
+        </view>
+        <text class="option-label">{{item.label}}</text>
+        <text class="option-score">{{item.score}}分</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 加载状态 -->
+  <view class="loading" wx:if="{{loading}}">
+    <text class="loading-text">正在加载题目...</text>
+  </view>
+
+  <!-- 底部导航 -->
+  <view class="nav-btns">
+    <view class="btn-outline nav-btn" wx:if="{{currentIndex > 0}}" bind:tap="prevQuestion">
+      上一题
+    </view>
+    <view class="btn-primary nav-btn" wx:if="{{currentIndex < questions.length - 1}}" bind:tap="nextQuestion">
+      {{selectedScore > 0 ? '下一题' : '跳过'}}
+    </view>
+    <view class="btn-primary nav-btn submit-btn" wx:if="{{currentIndex === questions.length - 1}}" bind:tap="submit">
+      提交测评
+    </view>
+  </view>
+</view>

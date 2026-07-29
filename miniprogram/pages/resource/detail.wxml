@@ -1,0 +1,20 @@
+<view class="container">
+  <!-- 文章头部 -->
+  <view class="card article-header">
+    <view class="article-meta">
+      <text class="tag tag-info">{{resource.category_name}}</text>
+      <text class="article-views">{{resource.view_count || 0}} 次浏览</text>
+    </view>
+    <text class="article-title">{{resource.title}}</text>
+  </view>
+
+  <!-- 文章内容 -->
+  <view class="card article-content">
+    <text class="content-text">{{resource.content}}</text>
+  </view>
+
+  <!-- 底部 -->
+  <view class="article-footer">
+    <text class="footer-text">💛 心桥 · 与你同行</text>
+  </view>
+</view>

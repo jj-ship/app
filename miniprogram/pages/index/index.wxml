@@ -1,0 +1,54 @@
+<view class="container">
+  <!-- 欢迎banner -->
+  <view class="banner">
+    <view class="banner-bg"></view>
+    <view class="banner-content">
+      <text class="banner-emoji">🌈</text>
+      <text class="banner-title">心桥 — 青少年心理健康测评</text>
+      <text class="banner-subtitle">关注你的内心世界，我们与你同在</text>
+    </view>
+  </view>
+
+  <!-- 开始测评主卡片 -->
+  <view class="card assess-card" bind:tap="startAssess">
+    <view class="assess-icon">💛</view>
+    <text class="assess-title">开始测评</text>
+    <text class="assess-desc">通过专业量表了解你的心理状态</text>
+    <view class="assess-meta">
+      <view class="meta-item">
+        <text class="meta-icon">📋</text>
+        <text class="meta-text">约30题</text>
+      </view>
+      <view class="meta-item">
+        <text class="meta-icon">⏱️</text>
+        <text class="meta-text">约5分钟</text>
+      </view>
+      <view class="meta-item">
+        <text class="meta-icon">📊</text>
+        <text class="meta-text">专业量表</text>
+      </view>
+    </view>
+    <view class="btn-primary assess-btn">立即开始测评</view>
+  </view>
+
+  <!-- 功能入口卡片 -->
+  <view class="func-cards">
+    <view class="func-card card" bind:tap="goHistory">
+      <text class="func-icon">📝</text>
+      <text class="func-title">查看历史记录</text>
+      <text class="func-desc">回顾过往测评结果</text>
+    </view>
+    <view class="func-card card" bind:tap="goResources">
+      <text class="func-icon">🌸</text>
+      <text class="func-title">探索自助资源</text>
+      <text class="func-desc">获取心理健康知识</text>
+    </view>
+  </view>
+
+  <!-- 底部鼓励语 -->
+  <view class="encourage">
+    <text class="encourage-icon">🫂</text>
+    <text class="encourage-text">你并不孤单，每个人都可能遇到困难</text>
+    <text class="encourage-sub">勇敢面对，就是改变的开始 ✨</text>
+  </view>
+</view>

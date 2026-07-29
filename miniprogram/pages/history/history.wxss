@@ -1,0 +1,87 @@
+.history-item {
+  padding: 32rpx;
+  margin-bottom: 20rpx;
+}
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+
+.history-date {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #333333;
+}
+
+.level-tag {
+  padding: 6rpx 20rpx;
+  border-radius: 24rpx;
+  font-size: 22rpx;
+  font-weight: 500;
+}
+
+.tag-low {
+  background: #E8F5E9;
+  color: #2E7D32;
+}
+
+.tag-medium {
+  background: #FFF3E0;
+  color: #E65100;
+}
+
+.tag-high {
+  background: #FFEBEE;
+  color: #C62828;
+}
+
+.history-scores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  margin-bottom: 16rpx;
+}
+
+.mini-score {
+  display: flex;
+  align-items: center;
+  padding: 6rpx 16rpx;
+  background: #FFFAF8;
+  border-radius: 16rpx;
+}
+
+.mini-label {
+  font-size: 22rpx;
+  color: #888888;
+  margin-right: 6rpx;
+}
+
+.mini-val {
+  font-size: 22rpx;
+  font-weight: 600;
+  color: #FF8C69;
+}
+
+.history-total {
+  font-size: 26rpx;
+  color: #555555;
+}
+
+.empty-sub {
+  font-size: 24rpx;
+  color: #BBBBBB;
+  margin-top: 8rpx;
+}
+
+.loading {
+  text-align: center;
+  padding: 80rpx 0;
+}
+
+.loading-text {
+  font-size: 28rpx;
+  color: #AAAAAA;
+}

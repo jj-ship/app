@@ -1,0 +1,40 @@
+<view class="container">
+  <!-- 日期与等级 -->
+  <view class="level-banner level-{{result.level}}">
+    <text class="level-emoji">{{levelInfo.emoji}}</text>
+    <text class="level-title">{{levelInfo.title}}</text>
+    <text class="level-date">测评时间：{{result.date}}</text>
+    <text class="level-desc">综合得分：{{result.total_score}}分</text>
+  </view>
+
+  <!-- 雷达图 -->
+  <view class="card chart-card">
+    <text class="section-title">五维度评估</text>
+    <canvas canvas-id="radarCanvas" class="radar-canvas" id="radarCanvas"></canvas>
+  </view>
+
+  <!-- 维度得分 -->
+  <view class="section-title">各维度分析</view>
+  <view class="dim-cards">
+    <view class="card dim-card" wx:for="{{dimList}}" wx:key="key">
+      <view class="dim-header">
+        <text class="dim-icon">{{item.icon}}</text>
+        <view class="dim-info">
+          <text class="dim-name">{{item.name}}</text>
+          <text class="dim-score">{{item.score}}分</text>
+        </view>
+      </view>
+      <view class="dim-bar">
+        <view class="dim-bar-fill dim-{{item.key}}" style="width: {{item.score}}%"></view>
+      </view>
+      <text class="dim-tip">{{item.tip}}</text>
+    </view>
+  </view>
+
+  <!-- 结果解读 -->
+  <view class="card" wx:if="{{result.suggestions}}">
+    <text class="section-title">结果解读</text>
+    <text class="interpretation-text">{{result.suggestions.overall}}</text>
+    <text class="interpretation-text" wx:if="{{result.suggestions.focus}}" style="margin-top:16rpx; color:#FF8C69;">{{result.suggestions.focus}}</text>
+  </view>
+</view>

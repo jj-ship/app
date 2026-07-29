@@ -1,0 +1,64 @@
+<view class="container">
+  <!-- 等级展示 -->
+  <view class="level-banner level-{{result.level}}">
+    <text class="level-emoji">{{levelInfo.emoji}}</text>
+    <text class="level-title">{{levelInfo.title}}</text>
+    <text class="level-desc">{{levelInfo.desc}}</text>
+  </view>
+
+  <!-- 雷达图 -->
+  <view class="card chart-card">
+    <text class="section-title">五维度评估</text>
+    <canvas canvas-id="radarCanvas" class="radar-canvas" id="radarCanvas"></canvas>
+    <view class="chart-total">综合得分：{{result.total_score}}分</view>
+  </view>
+
+  <!-- 维度得分 -->
+  <view class="section-title">各维度分析</view>
+  <view class="dim-cards">
+    <view class="card dim-card" wx:for="{{dimList}}" wx:key="key">
+      <view class="dim-header">
+        <text class="dim-icon">{{item.icon}}</text>
+        <view class="dim-info">
+          <text class="dim-name">{{item.name}}</text>
+          <text class="dim-score">{{item.score}}分</text>
+        </view>
+      </view>
+      <view class="dim-bar">
+        <view class="dim-bar-fill dim-{{item.key}}" style="width: {{item.score}}%"></view>
+      </view>
+      <text class="dim-tip">{{item.tip}}</text>
+    </view>
+  </view>
+
+  <!-- 结果解读 -->
+  <view class="card result-interpretation">
+    <text class="section-title">结果解读</text>
+    <text class="interpretation-text">{{result.suggestions.overall}}</text>
+    <text class="interpretation-text" wx:if="{{result.suggestions.focus}}" style="margin-top:16rpx; color:#FF8C69;">{{result.suggestions.focus}}</text>
+  </view>
+
+  <!-- 推荐资源 -->
+  <view class="section-title">推荐资源</view>
+  <view class="resource-list" wx:if="{{result.resources && result.resources.length > 0}}">
+    <view
+      class="card resource-item"
+      wx:for="{{result.resources}}"
+      wx:key="id"
+      data-id="{{item.id}}"
+      bind:tap="goResource"
+    >
+      <view class="resource-title-row">
+        <text class="resource-icon">📖</text>
+        <text class="resource-title">{{item.title}}</text>
+      </view>
+      <text class="resource-summary">{{item.summary}}</text>
+    </view>
+  </view>
+
+  <!-- 底部按钮 -->
+  <view class="bottom-btns">
+    <view class="btn-primary" bind:tap="retry">重新测评</view>
+    <view class="btn-outline" style="margin-top:20rpx;" bind:tap="moreResources">查看更多资源</view>
+  </view>
+</view>

@@ -1,0 +1,177 @@
+.level-banner {
+  text-align: center;
+  padding: 48rpx 32rpx;
+  border-radius: 24rpx;
+  margin-bottom: 32rpx;
+}
+
+.level-low {
+  background: linear-gradient(135deg, #E8F5E9, #C8E6C9);
+}
+
+.level-medium {
+  background: linear-gradient(135deg, #FFF3E0, #FFE0B2);
+}
+
+.level-high {
+  background: linear-gradient(135deg, #FFEBEE, #FFCDD2);
+}
+
+.level-emoji {
+  display: block;
+  font-size: 72rpx;
+  margin-bottom: 12rpx;
+}
+
+.level-title {
+  display: block;
+  font-size: 40rpx;
+  font-weight: 700;
+  margin-bottom: 8rpx;
+}
+
+.level-low .level-title { color: #2E7D32; }
+.level-medium .level-title { color: #E65100; }
+.level-high .level-title { color: #C62828; }
+
+.level-desc {
+  font-size: 26rpx;
+  color: #666666;
+}
+
+.chart-card {
+  text-align: center;
+}
+
+.radar-canvas {
+  width: 500rpx;
+  height: 500rpx;
+  margin: 0 auto;
+}
+
+.chart-total {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #FF8C69;
+  margin-top: 8rpx;
+}
+
+.section-title {
+  display: block;
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #333333;
+  margin-bottom: 24rpx;
+  padding-left: 8rpx;
+  border-left: 6rpx solid #FF8C69;
+}
+
+.dim-cards {
+  margin-bottom: 24rpx;
+}
+
+.dim-card {
+  padding: 24rpx 28rpx;
+  margin-bottom: 16rpx;
+}
+
+.dim-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16rpx;
+}
+
+.dim-icon {
+  font-size: 40rpx;
+  margin-right: 16rpx;
+}
+
+.dim-info {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dim-name {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #333333;
+}
+
+.dim-score {
+  font-size: 28rpx;
+  font-weight: 700;
+  color: #FF8C69;
+}
+
+.dim-bar {
+  height: 10rpx;
+  background: #F5E6DD;
+  border-radius: 5rpx;
+  overflow: hidden;
+  margin-bottom: 8rpx;
+}
+
+.dim-bar-fill {
+  height: 100%;
+  border-radius: 5rpx;
+  transition: width 0.6s ease;
+}
+
+.dim-anxiety { background: #EF5350; }
+.dim-social { background: #FF7043; }
+.dim-burnout { background: #FFA726; }
+.dim-family { background: #42A5F5; }
+.dim-efficacy { background: #66BB6A; }
+
+.dim-tip {
+  font-size: 22rpx;
+  color: #AAAAAA;
+}
+
+.result-interpretation {
+  margin-bottom: 24rpx;
+}
+
+.interpretation-text {
+  font-size: 28rpx;
+  line-height: 1.8;
+  color: #555555;
+  display: block;
+}
+
+.resource-list {
+  margin-bottom: 24rpx;
+}
+
+.resource-item {
+  padding: 28rpx 32rpx;
+}
+
+.resource-title-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8rpx;
+}
+
+.resource-icon {
+  font-size: 32rpx;
+  margin-right: 12rpx;
+}
+
+.resource-title {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #333333;
+}
+
+.resource-summary {
+  font-size: 24rpx;
+  color: #888888;
+  line-height: 1.6;
+}
+
+.bottom-btns {
+  padding: 32rpx 0 48rpx;
+}
